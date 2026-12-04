@@ -69,6 +69,10 @@ Low latency. Multi-chain.
 - https://www.codex.io
 - Codex indexes thousands of transactions per second across 80+ networks and serves enriched token data through a GraphQL API and websockets: real-time and historical USD pricing, charts, holder balances, aggregated volume and liquidity, scam filtering, and trending algorithms. Used by teams like Coinbase, TradingView, and Uniswap.
 
+### DexPaprika: DEX pool, swap and token price API across 35 chains
+- https://docs.dexpaprika.com/introduction
+- DexPaprika indexes 230+ DEXes and serves pools, swaps, token prices and OHLCV over REST, with SSE streams for live prices and a hosted MCP server. EVM coverage includes Ethereum, Base, Arbitrum, Optimism, BNB Chain, Avalanche, Polygon, HyperEVM and Monad, plus Solana, Sui and Tron. Free tier, with paid plans for real-time data and higher limits.
+
 ### OnFinality Indexer: Production-ready hosting for The Graph and SubQuery
 - https://onfinality.io/en/indexer-services
 - [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
