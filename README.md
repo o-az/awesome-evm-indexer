@@ -81,3 +81,7 @@ Low latency. Multi-chain.
 ### BlockVectra: Hosted EVM data APIs
 - https://docs.blockvectra.com/en/api/data/?ref=gh-evm-indexer
 - API-key authenticated REST access to indexed EVM data, with per-chain coverage discovery, cursor pagination and dataset freshness metadata. A TypeScript SDK is available. Historical coverage and datasets vary by chain.
+
+### Holosol SuperRPC: Zero-API-key multi-chain EVM and Solana JSON-RPC over x402
+- https://holosol.xyz
+- Pay-per-call JSON-RPC across 13 EVM chains (Ethereum, Base, Arbitrum, Optimism, Polygon, BNB, HyperEVM, Sei, Avalanche, Monad, MegaETH, Berachain, Sonic) and Solana via HTTP 402 USDC micropayments with no signup or API keys. Exposes Streamable HTTP MCP (`https://holosol.xyz/mcp`), OpenAPI/x402 manifests, and open-source TypeScript/Python adapters at https://github.com/staccDOTsol/holosol-adapters.
