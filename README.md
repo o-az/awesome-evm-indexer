@@ -81,3 +81,7 @@ Low latency. Multi-chain.
 ### BlockVectra: Hosted EVM data APIs
 - https://docs.blockvectra.com/en/api/data/?ref=gh-evm-indexer
 - API-key authenticated REST access to indexed EVM data, with per-chain coverage discovery, cursor pagination and dataset freshness metadata. A TypeScript SDK is available. Historical coverage and datasets vary by chain.
+
+### rhnode: a self-hosted Robinhood Chain node and indexer
+- https://github.com/robert-schmidt/rhnode
+- One `docker compose` stack: an Arbitrum Nitro node for Robinhood Chain (chain id 4663), optionally its own Ethereum L1 node, ClickHouse and a TypeScript ingest. Decodes every block into exact token balances and holders, ERC-20 transfers back to genesis, pools, a price for every swap, 1-minute candles and per-wallet trades, served over JSON-RPC, WebSocket and an Etherscan/Blockscout-compatible API, with a block explorer on the same index. No API keys, MIT.
